@@ -21,7 +21,6 @@ NewsApp - новостное андроид приложение, отображ
 * главную модель данных `News`, используемую для бизнес-логики
 -----
 ### _ Файлы: _
-----
 * `NewsRepository`, `News`, `GetLatestNewsUseCase`
 
 ## 2. _Data_
@@ -35,7 +34,6 @@ NewsApp - новостное андроид приложение, отображ
 из сетевого запроса, далее он преобразовывает их с помощью маппера-расширение `Article.toNews` и возвращает новый(преобразованный) список данных\
 -----
 ### _ Файлы: _
------
 * `Constants`, `Article.toNews`, `Article`, `NewsResponse`, `Source`, `NewsAPI`
 * `RetryInterceptor`, `RetrofitInstanse`, `RemoteDataSource`, `RemoteDataSourceImpl`, `NewsRepositoryImpl`
 
@@ -50,7 +48,6 @@ NewsApp - новостное андроид приложение, отображ
 * навигацию в активити `MainActivity`, реализованной через navController и navHost
 ------
 ### _ Файлы: _
------
 * `MainScreen`,`NewsItemCard`,`DetailScreen`, `NavigationScreens`, `NewsItem`, `News.toNewsItem`,
 * `MainActivity`, `NewsViewModel`, `NewsViewModelFactory`
 
