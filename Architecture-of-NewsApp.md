@@ -65,7 +65,7 @@ private fun handleError(e: Exception) {
             else -> Log.e("ErrorHandler","Неизвестная ошибка")
         }
     }
-}
+
 Используется в данном участке кода, но сама по себе универсальна и может быть вставлена по всему проекту:
 private fun loadNewsItems(){
         viewModelScope.launch {
