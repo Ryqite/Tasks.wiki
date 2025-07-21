@@ -68,14 +68,14 @@ NewsApp - новостное андроид приложение, отображ
         }
 ```
 Используется в данном участке кода, но сама по себе универсальна и может быть вставлена по всему проекту:
-``kotlin
-private fun loadNewsItems(){
-        viewModelScope.launch {
-            try {
-            _latestNews.value = getLatestNews().map { it.toNewsItem() }
-            } catch (e: Exception) {
-                handleError(e)
+    ```kotlin
+    private fun loadNewsItems(){
+            viewModelScope.launch {
+                try {
+                _latestNews.value = getLatestNews().map { it.toNewsItem() }
+                } catch (e: Exception) {
+                    handleError(e)
+                }
             }
         }
-    }
 ```
