@@ -52,19 +52,19 @@ NewsApp - новостное андроид приложение, отображ
 ---
 ## Обработка ошибок:
 Функция которая обеспечивает точное определение типа ошибки и информирует пользователя через логи:
-private fun handleError(e: Exception) {
+    private fun handleError(e: Exception) {
         when (e) {
-            is IOException -> Log.e("ErrorHandler","Ошибка сети: ${e.message}")
-            is HttpException -> when (e.code()) {
-                401 -> Log.e("ErrorHandler","Требуется авторизация")
-                403 -> Log.e("ErrorHandler","Доступ запрещен")
-                404 -> Log.e("ErrorHandler","Новости не найдены")
-                in 500..599 -> Log.e("ErrorHandler","Ошибка сервера")
-                else -> Log.e("ErrorHandler","HTTP ошибка: ${e.code()}")
+                is IOException -> Log.e("ErrorHandler","Ошибка сети: ${e.message}")
+                is HttpException -> when (e.code()) {
+                    401 -> Log.e("ErrorHandler","Требуется авторизация")
+                    403 -> Log.e("ErrorHandler","Доступ запрещен")
+                    404 -> Log.e("ErrorHandler","Новости не найдены")
+                    in 500..599 -> Log.e("ErrorHandler","Ошибка сервера")
+                    else -> Log.e("ErrorHandler","HTTP ошибка: ${e.code()}")
+                }
+                else -> Log.e("ErrorHandler","Неизвестная ошибка")
             }
-            else -> Log.e("ErrorHandler","Неизвестная ошибка")
         }
-    }
 
 Используется в данном участке кода, но сама по себе универсальна и может быть вставлена по всему проекту:
 private fun loadNewsItems(){
