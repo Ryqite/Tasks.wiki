@@ -19,7 +19,9 @@ NewsApp - новостное андроид приложение, отображ
 * бизнес-операцию, которая представляется в виде `UseCase` и вынесена в отдельный класс (исп. operator fun invoke так что вызывается как функция),
 принимает репозиторий как параметр и является делегатом его работы для viewmodel в _Presentation_ слое
 * главную модель данных `News`, используемую для бизнес-логики
-_Файлы: _
+-----
+### _ Файлы: _
+----
 * `NewsRepository`, `News`, `GetLatestNewsUseCase`
 
 ## 2. _Data_
@@ -30,8 +32,10 @@ _Файлы: _
 * API интерфейс `NewsAPI`, интерсептор `RetryInterceptor` и сущность `RetrofitInstanse` для осуществления сетевых запросов на получение списка новостей
 * Интерфейс `RemoteDataSource` и его имплементацию `RemoteDataSourceImpl` как способ делегирования вызова методов `NewsAPI`
 * Реализацию `NewsRepository` из _Domain_ слоя в виде `NewsRepositoryImpl`, который использует `RemoteDataSourceImpl` для получение данных
-из сетевого запроса, далее он преобразовывает их с помощью маппера-расширение `Article.toNews` и возвращает новый(преобразованный) список данных
-_Файлы: _
+из сетевого запроса, далее он преобразовывает их с помощью маппера-расширение `Article.toNews` и возвращает новый(преобразованный) список данных\
+-----
+### _ Файлы: _
+-----
 * `Constants`, `Article.toNews`, `Article`, `NewsResponse`, `Source`, `NewsAPI`
 * `RetryInterceptor`, `RetrofitInstanse`, `RemoteDataSource`, `RemoteDataSourceImpl`, `NewsRepositoryImpl`
 
@@ -44,7 +48,9 @@ _Файлы: _
 * `NewsViewModelFactory` для создания своей версии viewmodel
 * sealed class `NavigationScreens`, для хранения объектов навигации (точек навигации) таких как `MainScreen` и `DetailScreen`
 * навигацию в активити `MainActivity`, реализованной через navController и navHost
-_Файлы:_
+------
+### _ Файлы: _
+-----
 * `MainScreen`,`NewsItemCard`,`DetailScreen`, `NavigationScreens`, `NewsItem`, `News.toNewsItem`,
 * `MainActivity`, `NewsViewModel`, `NewsViewModelFactory`
 
