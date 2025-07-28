@@ -53,6 +53,7 @@ NewsApp - новостное андроид приложение, отображ
 ## Диаграммы приложения:
 ### 1. Диаграмма архитектуры
 <img width="816" height="1591" alt="MVVM Scheme drawio" src="https://github.com/user-attachments/assets/8bfa8271-e3e8-4f9b-a511-d9c09b611738" />
+
 ---
 ## Особенности архитектуры:
 - реактивный подход к отображению состояния используя StateFlow 
