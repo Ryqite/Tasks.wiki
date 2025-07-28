@@ -10,7 +10,7 @@ NewsApp - новостное андроид приложение, отображ
 1. [Domain](https://github.com/Ryqite/Tasks/wiki/Architecture-of-NewsApp#1-domain)
 2. [Data](https://github.com/Ryqite/Tasks/wiki/Architecture-of-NewsApp#2-data)
 3. [Presentation](https://github.com/Ryqite/Tasks/wiki/Architecture-of-NewsApp#3-presentation)
-4. 
+4. [Diagrams](https://github.com/Ryqite/Tasks/wiki/Architecture-of-NewsApp#диаграммы-приложения)
 -------
 ## 1. _Domain_
 Содержит:
