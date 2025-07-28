@@ -10,9 +10,8 @@ NewsApp - новостное андроид приложение, отображ
 1. [Domain](https://github.com/Ryqite/Tasks/wiki/Architecture-of-NewsApp#1-domain)
 2. [Data](https://github.com/Ryqite/Tasks/wiki/Architecture-of-NewsApp#2-data)
 3. [Presentation](https://github.com/Ryqite/Tasks/wiki/Architecture-of-NewsApp#3-presentation)
+4. 
 -------
-Приложение реализует паттерн MVVM, вот диаграмма его архитектуры:
-<img width="816" height="1591" alt="MVVM Scheme drawio" src="https://github.com/user-attachments/assets/8bfa8271-e3e8-4f9b-a511-d9c09b611738" />
 ## 1. _Domain_
 Содержит:
 * интерфейс `NewsRepository` репозитория, который будет получать данные из сети
@@ -50,7 +49,10 @@ NewsApp - новостное андроид приложение, отображ
 ### _ Файлы: _
 * `MainScreen`,`NewsItemCard`,`DetailScreen`, `NavigationScreens`, `NewsItem`, `News.toNewsItem`,
 * `MainActivity`, `NewsViewModel`, `NewsViewModelFactory`
-
+---
+## Диаграммы приложения:
+### 1. Диаграмма архитектуры
+<img width="816" height="1591" alt="MVVM Scheme drawio" src="https://github.com/user-attachments/assets/8bfa8271-e3e8-4f9b-a511-d9c09b611738" />
 ---
 ## Особенности архитектуры:
 - реактивный подход к отображению состояния используя StateFlow 
