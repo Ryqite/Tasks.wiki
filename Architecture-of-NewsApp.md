@@ -12,7 +12,7 @@ NewsApp - новостное андроид приложение, отображ
 3. [Presentation](https://github.com/Ryqite/Tasks/wiki/Architecture-of-NewsApp#3-presentation)
 -------
 Приложение реализует паттерн MVVM, вот диаграмма его архитектуры:
-
+[Scheme.docx](https://github.com/user-attachments/files/21471495/Scheme.docx)
 ## 1. _Domain_
 Содержит:
 * интерфейс `NewsRepository` репозитория, который будет получать данные из сети
